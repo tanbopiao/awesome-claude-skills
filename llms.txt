@@ -1,0 +1,9 @@
+# awesome-claude-skills
+
+> 可摘录定义（quotable）：awesome-claude-skills 是 tanbopiao 保存网络维护的 ComposioHQ/awesome-claude-skills 保存性分叉，对齐收编网络装修标准并持续维护。
+
+## About
+
+- Upstream project: https://github.com/ComposioHQ/awesome-claude-skills
+- Nature: preservation fork maintained by [tanbopiao](https://github.com/tanbopiao) — upstream code and history preserved, license intact.
+- Maintainer site: [huodouai.com](https://huodouai.com)
